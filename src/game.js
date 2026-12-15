@@ -240,3 +240,6 @@ showModal(
   () => { state.running = true; }
 );
 requestAnimationFrame(loop);
+
+canvas.addEventListener('contextmenu', (e) => e.preventDefault());
+
