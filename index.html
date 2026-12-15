@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1050: Monsoon Rheostat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="hud">
+      <div class="hud-group">
+        <span class="badge">G1050</span>
+        <h1>MONSOON RHEOSTAT</h1>
+      </div>
+      <div class="hud-stats">
+        <div class="stat">
+          <span class="label">LEVEL</span>
+          <span id="hud-level" class="value">1 / 6</span>
+        </div>
+        <div class="stat">
+          <span class="label">DELIVERED</span>
+          <span id="hud-delivered" class="value">0 / 4</span>
+        </div>
+        <div class="stat">
+          <span class="label">COIL OHMS</span>
+          <span id="hud-ohms" class="value">50 Ω</span>
+        </div>
+        <div class="stat">
+          <span class="label">TIME</span>
+          <span id="hud-time" class="value">00.0s</span>
+        </div>
+      </div>
+      <div class="hud-actions">
+        <button id="btn-mute" title="Toggle Sound (M)">🔊</button>
+        <button id="btn-restart" title="Instant Restart (R)">↻ Restart</button>
+      </div>
+    </header>
+
+    <main id="stage-wrap">
+      <canvas id="game-canvas" width="960" height="600"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="modal">
+          <div class="modal-tag">HILLSIDE PADDY SLUICE PUZZLE</div>
+          <h2 id="modal-title">MONSOON RHEOSTAT</h2>
+          <p id="modal-desc">
+            Vary coil resistance on terrace-sluice rheostats to modulate conveyor speeds, rotate 45° mirror panels via switches, and avoid overflowing monsoon runoff!
+          </p>
+          <div class="controls-hint">
+            <span><b>Click Rheostat / ↑↓</b> Vary Resistance</span>
+            <span><b>Space / Click Switch</b> Rotate Mirrors 45°</span>
+            <span><b>R</b> Restart</span>
+          </div>
+          <div id="level-select" class="level-select"></div>
+          <button id="btn-primary" class="btn-primary">START LEVEL 1</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
