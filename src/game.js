@@ -235,7 +235,7 @@ function loop(now) {
 loadLevel(0);
 showModal(
   'MONSOON RHEOSTAT',
-  'Vary coil resistance [↑/↓ or Click] to modulate conveyor speeds, rotate 45° mirror panels [Space], and avoid overflowing monsoon runoff!',
+  'Guide crates to the green goal without crashing! Click a yellow Rheostat Dial (or press ↑/↓) to change conveyor speed, press Space or click a green Switch to rotate mirrors 45°, and avoid blue monsoon runoff!',
   'START LEVEL 1',
   () => { state.running = true; }
 );
